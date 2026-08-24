@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Video & Raw Data (Keep repo lightweight)
+*.avi
+*.mp4
+*.tif
+*.jpg
+*.png
+*.npz
+*.mat
+*.xlsx
+
+# Local IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
